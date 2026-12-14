@@ -351,11 +351,11 @@ export default function Calculator() {
 
   return (
     <section
-      aria-label="Calculator"
+      aria-label="Fardeen's Calculator"
       className="w-full max-w-[340px] rounded-2xl border border-[#E6DEC8] bg-[#FFFDF8] p-5 shadow-[0_6px_20px_rgba(92,77,42,0.06)]"
     >
       <p className="mb-3 text-[11px] uppercase tracking-[0.18em] text-[#9A8F76]">
-        Calculator
+        Fardeen's Calculator
       </p>
 
       <div className="mb-4 rounded-xl border border-[#E4DAC0] bg-[#F5EFE0] px-4 py-4 text-right">
@@ -369,7 +369,7 @@ export default function Calculator() {
           <div
             role="status"
             aria-live="polite"
-            aria-label="Calculator display"
+            aria-label="Fardeen's Calculator display"
             className={`w-full overflow-x-auto overflow-y-hidden whitespace-nowrap text-right font-mono font-medium leading-snug tabular-nums tracking-tight text-[#2A251B] ${displaySizeClass}`}
           >
             {state.currentInput}
